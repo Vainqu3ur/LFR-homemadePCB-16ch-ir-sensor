@@ -1,0 +1,49 @@
+Arduino Micro
+
+TB6612FNG dual motor driver module
+
+0.96" I2C OLED display module
+
+HM-10 BLE Bluetooth module
+
+MicroSD card module
+
+Samsung MicroSD card
+
+Piezoelectric buzzer
+
+3x tactile push buttons
+
+Slide switch
+
+Homemade single-sided etched control PCB (LFR 4.2.1)
+
+Male and female pin headers
+
+16x TCRT5000 reflective IR sensors
+
+16-channel analog multiplexer module (HW-178 / CD74HC4067)
+
+Through-hole resistors
+
+Homemade single-sided etched IR array PCB (PERANNEX)
+
+2x 25GA 12V 600 RPM DC gear motors
+
+LiPo battery pack
+
+DC-DC boost converter
+
+XT60 connector (male/female pair)
+
+Perfboard / veroboard spine plate
+
+Ball caster wheel
+
+2x textured rubber/knurled grip wheels
+
+Jumper wires
+
+JST connector
+
+Heat-shrink tubing
